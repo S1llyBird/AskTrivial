@@ -1,0 +1,4 @@
+# Optional figure rendering only; execution and metrics require Node.js alone.
+reportlab>=4.0,<5
+pypdfium2>=4.30,<6
+Pillow>=10,<13

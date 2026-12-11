@@ -13,6 +13,7 @@
     "run": "node run-experiment-batch.mjs run",
     "status": "node run-experiment-batch.mjs status",
     "metrics": "node analysis/calculate-metrics.mjs",
-    "test": "node --test tests/*.test.mjs harness/test/*.test.mjs opencode-harness/test/*.test.mjs"
+    "test": "node --test tests/*.test.mjs harness/test/*.test.mjs opencode-harness/test/*.test.mjs",
+    "heatmap:data": "node analysis/export-heatmap-data.mjs"
   }
 }

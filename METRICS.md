@@ -8,7 +8,7 @@ Let I be the fixed planned set, N = |I|, and t be Recall or Use. Each case has i
 - If Recall unexpectedly returns tool calls, score the response text. An answer present only in tool arguments does not count as a correct text answer.
 - Use: require exactly one function call, the correct tool name, a valid JSON argument object, exactly the required argument keys, and an accepted value for every argument. String values use NFKC, case, and whitespace normalization, without substring matching. Requests use `tool_choice=auto`; tool calls are neither forced nor executed.
 
-No model judge is used. The `Acc_*` names describe accuracy under the existing exact-match scoring rules. Keyword-based answer metrics are not computed.
+No model judge is used. The `Acc_*` names describe accuracy under the existing exact-match scoring rules.
 
 ## Three accuracies
 

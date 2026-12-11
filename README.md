@@ -4,7 +4,7 @@ AskTrivial evaluates whether a model can recall and use previously recorded info
 
 ## Installation
 
-Requires **Node.js 24+**. Running and scoring the benchmark require neither Python, a GPU, nor a model-based judge.
+Requires **Node.js 24+**. Running and scoring the benchmark require neither Python, a GPU, nor a model-based judge. Optional figure rendering uses Python 3.9+ and the plotting dependencies below.
 
 ```sh
 npm --prefix harness ci --ignore-scripts --no-audit --no-fund
@@ -80,7 +80,7 @@ HTTP 502/503/504 failures receive at most three additional retries. Truncated ou
 
 ## Metrics
 
-Outputs use `Acc_full`, `Acc_comp`, and `Acc_retained`; KM is not reported. See [METRICS.md](METRICS.md) for scoring rules, formulas, and missing-value conventions.
+Outputs use `Acc_full`, `Acc_comp`, and `Acc_retained`. See [METRICS.md](METRICS.md) for scoring rules, formulas, and missing-value conventions.
 
 ```sh
 node analysis/calculate-metrics.mjs \
@@ -90,6 +90,44 @@ node analysis/calculate-metrics.mjs \
 ```
 
 The command writes `metrics.json` and `metrics.md`, with all / User / Agent / Tool summaries: three accuracies for both Recall and Use, retention, D, and pooled task averages. Specify the directory containing one batch's `state.json` to avoid mixing models or duplicate runs. Unfinished cases remain in the planned set and affected metrics are `null`; they are neither dropped nor scored as wrong. Historical runs with the same state/case/report format can also be recomputed offline.
+
+## OPQ heatmaps
+
+The plotting workflow produces six panels: Recall and Use for o-p, o-q, and p-q. Each panel uses four frozen 128K-token bins per axis (0-512K, K=1,000), summing over the unshown axis. Cell labels show actual accuracy and correct/eligible counts. The lowercase o on the figure corresponds to O in dataset metadata.
+
+Install the optional plotting dependencies:
+
+```sh
+python3 -m pip install -r analysis/requirements-plot.txt
+```
+
+Export one completed batch using the same scoring and strict-retention implementation as the metrics command, then render the figure:
+
+```sh
+node analysis/export-heatmap-data.mjs \
+  --batch-dir outputs/batches/qwen-dsh-offtopic \
+  --runs-dir outputs/runs \
+  --metric Acc_comp \
+  --source all \
+  --out outputs/figures/qwen-dsh-offtopic/data.json
+
+python3 analysis/plot-heatmaps.py \
+  --input outputs/figures/qwen-dsh-offtopic/data.json \
+  --out outputs/figures/qwen-dsh-offtopic/heatmap \
+  --color-scale relative
+```
+
+The output stem produces `heatmap.pdf`, `heatmap.svg`, `heatmap.png`, and `heatmap.json`. PDF and SVG are vector figures; PNG is rendered at 300 dpi. Figures use Times serif fonts, a shared YlGnBu palette, and a 7-inch two-column paper layout. Model titles and overall sample-count banners are omitted.
+
+Options:
+
+- `--metric Acc_full|Acc_comp|Acc_retained` selects the accuracy definition. Acc_retained uses retained cases as its cell denominator.
+- `--source all|user|agent|tool` selects a source in the export step.
+- Repeat `--batch-dir` to pool completed model/harness batches of **identical final cases**. Numerators and denominators are summed before division; cell percentages are not averaged. Duplicate batches and incompatible case sets are rejected. Off-topic, On-topic, and Similar should be exported separately because their final cases differ.
+- `--color-scale relative` (default) uses the observed minimum and maximum across all six panels. The numbers remain actual accuracies, not relative changes. `--color-scale absolute` uses 0-100% and is suitable for comparisons across figures. Optional `--vmin 0 --vmax 0.6` sets shared limits; clipping observed rates is rejected.
+- `--hide-counts` displays percentages only. `--formats pdf svg` skips PNG rendering.
+
+Structurally infeasible cells are gray and blank. Feasible cells without observations or without retained cases are labeled N/A. Incomplete batches are rejected so missing cases cannot silently alter the distribution. The JSON sidecar preserves every cell's numerator, denominator, planned-case count, and color limits. These are marginal projections, not analyses holding the third axis fixed.
 
 ## Controlled compaction protocol
 
@@ -117,6 +155,9 @@ These are controlled adapters, not complete native CLI products. Pi's source-der
 | `lib/deepseek.mjs` | Shared Chat Completions client, thinking controls, and retry policies |
 | `lib/metrics.mjs` | Shared implementation of accuracy, retention, retained accuracy, D, and averages |
 | `analysis/calculate-metrics.mjs` | Offline metrics entry point |
+| `lib/heatmaps.mjs` | Frozen OPQ projections and count-based cell aggregation |
+| `analysis/export-heatmap-data.mjs` | Export complete batch statistics for plotting |
+| `analysis/plot-heatmaps.py` | Render six-panel PDF, SVG, and PNG heatmaps |
 | `examples/` | Runnable model configuration templates |
 | `tests/` | Offline regression tests |
 
