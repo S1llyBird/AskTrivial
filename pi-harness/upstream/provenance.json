@@ -1,0 +1,2135 @@
+{
+  "repository": "https://github.com/earendil-works/pi",
+  "commit": "827383a15262905f82e418483825a49dbb1adbf5",
+  "license": "MIT",
+  "source_package": "@earendil-works/pi-coding-agent",
+  "source_version": "1.5.2",
+  "archive_url": "https://codeload.github.com/badlogic/pi-mono/tar.gz/827383a15262905f82e418483825a49dbb1adbf5",
+  "archive_sha256": "3addb886b45ad75ed1e0ff35208450b9ff4196f6b7263d8636ed5b418dcb32f4",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "0457f5bcec3b3b211605dfb5d1a49042fd638f3686a410fe099c24a25af13c48",
+      "bytes": 1069,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/LICENSE"
+    },
+    {
+      "path": "package.json",
+      "sha256": "620719a8db400d61daf034212f36611bbdd00f570a6f689c13b7007649f10d6d",
+      "bytes": 5026,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/package.json"
+    },
+    {
+      "path": "packages/ai/package.json",
+      "sha256": "a9cb95da4a7d5d7c2df2118c1d4db81cada3f1acbf877c4f7d893a785d091ad9",
+      "bytes": 3181,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/package.json"
+    },
+    {
+      "path": "packages/ai/src/api/anthropic-messages.lazy.ts",
+      "sha256": "5d1925e8b2664c91a11ef4c73d8c400b4075597c8c4e8beb085f8e4ba137fc08",
+      "bytes": 199,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/anthropic-messages.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/anthropic-messages.ts",
+      "sha256": "58c170051620e047c9cccdec056b4b401432ae689571b7e3e245e93e4e3e61ae",
+      "bytes": 70677,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/anthropic-messages.ts"
+    },
+    {
+      "path": "packages/ai/src/api/azure-openai-config.ts",
+      "sha256": "309852e8fb4eb5c0939ff4ae134fc756fb43d608e0e8927c3360c0a7478c982d",
+      "bytes": 3427,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/azure-openai-config.ts"
+    },
+    {
+      "path": "packages/ai/src/api/azure-openai-responses.lazy.ts",
+      "sha256": "de36a9a2749ac4cb45a5449356bceadb676d1a16e6d46f4fc5522a3f700aa2fd",
+      "bytes": 206,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/azure-openai-responses.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/azure-openai-responses.ts",
+      "sha256": "93bfd254148dec2beb1fbc0f2475d20de8db9c8d2b28fef9945642e25abf1894",
+      "bytes": 9450,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/azure-openai-responses.ts"
+    },
+    {
+      "path": "packages/ai/src/api/bedrock-converse-stream.lazy.ts",
+      "sha256": "7acdf710be212a6b75ce940be10f139d44d1e6a5bfb4fad9641e3695cfd6fba4",
+      "bytes": 1874,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/bedrock-converse-stream.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/bedrock-converse-stream.ts",
+      "sha256": "465b3ceb223ff4959a50c68c0265c1d72b5a1c8cb22e4f3707b3b03f2ec61ca6",
+      "bytes": 53758,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/bedrock-converse-stream.ts"
+    },
+    {
+      "path": "packages/ai/src/api/classifier-shared.ts",
+      "sha256": "8d03c399d5068f21da58fe000d5ef967e47654f685cb466375730dc75f3e9fa8",
+      "bytes": 4784,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/classifier-shared.ts"
+    },
+    {
+      "path": "packages/ai/src/api/cloudflare-ai-binding.ts",
+      "sha256": "57f702b91453810241fd50a5629628fcc3d556e75909a37fae857d0a5d27d8fb",
+      "bytes": 4604,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/cloudflare-ai-binding.ts"
+    },
+    {
+      "path": "packages/ai/src/api/cloudflare-workers-ai-system-one.lazy.ts",
+      "sha256": "7dbbb52e4c1412671c0c6f72938acdbac02ddc0a7841736eac9e942e71709776",
+      "bytes": 275,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/cloudflare-workers-ai-system-one.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/cloudflare-workers-ai-system-one.ts",
+      "sha256": "f8bf74222a675fee5c6bdcee8ed70c0be006165417940cae47098f650f2ae900",
+      "bytes": 2733,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/cloudflare-workers-ai-system-one.ts"
+    },
+    {
+      "path": "packages/ai/src/api/cloudflare.ts",
+      "sha256": "08b69898fff115d1cd11339feb12ba35b3694f879e278838f3a13f6b22594d1e",
+      "bytes": 1041,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/cloudflare.ts"
+    },
+    {
+      "path": "packages/ai/src/api/constrained-sampling.ts",
+      "sha256": "486e616ebdad5521b2d31859d95b7612e261fd18fd4edbfd019d71df2d4ce5ab",
+      "bytes": 11958,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/constrained-sampling.ts"
+    },
+    {
+      "path": "packages/ai/src/api/github-copilot-headers.ts",
+      "sha256": "32d154965223d746140957ca6754f69955f1c631ed5e8445dcf2be11bb4b5180",
+      "bytes": 1184,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/github-copilot-headers.ts"
+    },
+    {
+      "path": "packages/ai/src/api/google-generative-ai.lazy.ts",
+      "sha256": "ba7700f2e44838fb19da46f866f47f35f4e10f5068800be1ea698e9e95e1e1ce",
+      "bytes": 202,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/google-generative-ai.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/google-generative-ai.ts",
+      "sha256": "588d88a8d5dad06910f30a0991a22edd2745be48e8ad1d7cb407fbc4f17b21fa",
+      "bytes": 14900,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/google-generative-ai.ts"
+    },
+    {
+      "path": "packages/ai/src/api/google-shared.ts",
+      "sha256": "9f21e74108961cc8045095964f9c5a691d05685720ff18df982cf5dc1d0ca142",
+      "bytes": 19733,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/google-shared.ts"
+    },
+    {
+      "path": "packages/ai/src/api/google-vertex.lazy.ts",
+      "sha256": "891f0e07eaaa1bb1df97f0a2d8f067df6acbab50078242108d93b96a710c4712",
+      "bytes": 189,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/google-vertex.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/google-vertex.ts",
+      "sha256": "16c19d34eaa1627f16378c478873c955d01ad111bcb4fa7ca1c9f5948e0a7bee",
+      "bytes": 17624,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/google-vertex.ts"
+    },
+    {
+      "path": "packages/ai/src/api/lazy.ts",
+      "sha256": "c96f02c439e513b3b855535578148c167c75008ea406f6da19e2d2671d0c8195",
+      "bytes": 4400,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/llama-cpp-classify.lazy.ts",
+      "sha256": "5253616db53ee0f28c3fb0682958094b6cbc49e4ad4a0640e47ba3137036e17a",
+      "bytes": 249,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/llama-cpp-classify.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/llama-cpp-classify.ts",
+      "sha256": "b2e00179df0c8b3d91bcb3cb295d75a9e91cb09ac002f08e5797e3ba907a8358",
+      "bytes": 18240,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/llama-cpp-classify.ts"
+    },
+    {
+      "path": "packages/ai/src/api/mistral-conversations.lazy.ts",
+      "sha256": "74267bc430c0c2562d166e4ae9d05966634e91b226bc564010b2b199db52dd86",
+      "bytes": 205,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/mistral-conversations.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/mistral-conversations.ts",
+      "sha256": "0910d2cef973a35802c3ad48ae7ad172753b8a9e65d32ad6b7e8628a51011777",
+      "bytes": 30807,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/mistral-conversations.ts"
+    },
+    {
+      "path": "packages/ai/src/api/openai-codex-responses.lazy.ts",
+      "sha256": "89e1883f937df0992b852970f574b5e1fc2a69fefaacc89628cd1d924a8af63f",
+      "bytes": 206,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/openai-codex-responses.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/openai-codex-responses.ts",
+      "sha256": "77e3ba48b13f2aa6a9aa124dfdbc80f79d8524768580532affc2e2ed7fbce014",
+      "bytes": 56427,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/openai-codex-responses.ts"
+    },
+    {
+      "path": "packages/ai/src/api/openai-completions.lazy.ts",
+      "sha256": "a1defe07f6d7bd37de3933164cc88cfeb2d46cf390d0bbb52c85b280cc58d193",
+      "bytes": 199,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/openai-completions.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/openai-completions.ts",
+      "sha256": "21740f1217f53ee3e33378784b87de383d308ace948d8b134f63288d880f2e7b",
+      "bytes": 63965,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/openai-completions.ts"
+    },
+    {
+      "path": "packages/ai/src/api/openai-decisions.lazy.ts",
+      "sha256": "909c94d3399f7984d659a63efa239f776f9eacbddbb754958e4a4d01544dfd9d",
+      "bytes": 246,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/openai-decisions.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/openai-decisions.ts",
+      "sha256": "5ee58f0e99805aee09f1b4edbf3f7ef68bf5fb7aa2b36d131518c836809b0724",
+      "bytes": 7098,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/openai-decisions.ts"
+    },
+    {
+      "path": "packages/ai/src/api/openai-prompt-cache.ts",
+      "sha256": "78727b9b42d5c5cdc47d17f44d532cdf951cbee3b158cacfb3e640d8f792e8a4",
+      "bytes": 358,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/openai-prompt-cache.ts"
+    },
+    {
+      "path": "packages/ai/src/api/openai-responses-shared.ts",
+      "sha256": "f5198fe8a6438008e0f57b149e4d2db4c93d839d30d904ddee33e44f6560e083",
+      "bytes": 36095,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/openai-responses-shared.ts"
+    },
+    {
+      "path": "packages/ai/src/api/openai-responses.lazy.ts",
+      "sha256": "ea6bf6019f6b2f949bce4ad248ec1e0fa25dd058a009cf70fb5eb0e99b4c94db",
+      "bytes": 195,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/openai-responses.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/openai-responses.ts",
+      "sha256": "f939947bea5a20aa6e29b48f6e0b69a04951f870301a226c3d74a4130ed08626",
+      "bytes": 17011,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/openai-responses.ts"
+    },
+    {
+      "path": "packages/ai/src/api/openrouter-images.lazy.ts",
+      "sha256": "ede9cfb9c7e12da4480a6db246eb9d8a4bff146c096d30f3d57ce8f4cd1b5cdc",
+      "bytes": 252,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/openrouter-images.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/openrouter-images.ts",
+      "sha256": "a4cb43836cde90d865bb22948f2ebedcc27f577cab13c3047b5f1982e54f0c87",
+      "bytes": 6325,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/openrouter-images.ts"
+    },
+    {
+      "path": "packages/ai/src/api/pi-messages.lazy.ts",
+      "sha256": "620e55f1a498f70c8578deb6375f9433c6991c98f6c323465b1889c2f07a72d9",
+      "bytes": 185,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/pi-messages.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/pi-messages.ts",
+      "sha256": "d521d2227b622fc624a75124c56c730c07a8d33a42b2f920a5dedc5a47ce9907",
+      "bytes": 14655,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/pi-messages.ts"
+    },
+    {
+      "path": "packages/ai/src/api/simple-options.ts",
+      "sha256": "2c68efb886b99998a8f3951a250243476ff0296b60c141ee4ed9515d50f6c5e9",
+      "bytes": 4893,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/simple-options.ts"
+    },
+    {
+      "path": "packages/ai/src/api/strict-tool-limits.ts",
+      "sha256": "19aaa1381b69029aab22d342503d0865f41f071ba6899a0889e1237e2a577309",
+      "bytes": 2553,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/strict-tool-limits.ts"
+    },
+    {
+      "path": "packages/ai/src/api/system-one-shared.ts",
+      "sha256": "4be07d266a37a2906adb8d6776a3e4fff4c100a199eb677e3b500b57fef7400f",
+      "bytes": 8984,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/system-one-shared.ts"
+    },
+    {
+      "path": "packages/ai/src/api/transform-messages.ts",
+      "sha256": "1afe70d8ab9ac24fcfc7ee46bf002b24f9557396ffe3c61e44d3e35c692e27f4",
+      "bytes": 8818,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/transform-messages.ts"
+    },
+    {
+      "path": "packages/ai/src/api/typesafe-system-one.lazy.ts",
+      "sha256": "db33fa5f4feab933ffa9478329e10124297dab2727093ea082e5f6ddbc3c8655",
+      "bytes": 251,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/typesafe-system-one.lazy.ts"
+    },
+    {
+      "path": "packages/ai/src/api/typesafe-system-one.ts",
+      "sha256": "3c73e0877e7f44a9ae4a25f481e1e752f585e4d3f8078464a68cdb093d30a965",
+      "bytes": 1687,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/api/typesafe-system-one.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/context.ts",
+      "sha256": "03101bfa711fad214af111e25328b6f607d6b0a7ebfe289af58a89cd55baf639",
+      "bytes": 1345,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/context.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/credential-store.ts",
+      "sha256": "50ebde56b80b5862025e031719006ea303edd9aa80fec780fbc64319bb9e2847",
+      "bytes": 2353,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/credential-store.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/helpers.ts",
+      "sha256": "37b4c7f8048f09a54363607fa91bb1c265ddfe0790067de3c3220c1f06485b90",
+      "bytes": 2061,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/helpers.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/anthropic.ts",
+      "sha256": "f72cd3bdb5d4fc8cc647487a69ed38464548c397062fbc2acfcef6431c9c0b0c",
+      "bytes": 9698,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/anthropic.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/callback-server.ts",
+      "sha256": "d842605c90726f56f2b779af8176e111e5f3dcbea839bc5f27e488e710b27d8e",
+      "bytes": 6643,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/callback-server.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/device-code.ts",
+      "sha256": "b402bbbf66d693ee7dd6c5e2c4e45544050722d5bfa3668b100df76284a4fb37",
+      "bytes": 3436,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/device-code.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/github-copilot.ts",
+      "sha256": "bf2d70b0be3efd66ebfbc875ea22655faca8104e3cff075d1414351c7ea77f5a",
+      "bytes": 15471,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/github-copilot.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/kimi-coding.ts",
+      "sha256": "b6e2211a82cd2a90a926ffa74986ae51dac607721f65fc0140d4fa46f8ede781",
+      "bytes": 9228,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/kimi-coding.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/load.ts",
+      "sha256": "57972581d8723edfa349c2cc0a88c143b5e0ab66960726955d7480f689a40689",
+      "bytes": 3745,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/load.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/meta.ts",
+      "sha256": "5927b98a5e399dd53fa2d9cda8a65310d235af68457cad93a678932635e069f7",
+      "bytes": 7317,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/meta.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/openai-chatgpt.ts",
+      "sha256": "ad9dbdd7ffa52fcbaff1d1be2d0ba97b643476aaf8930e6dd67147bf35c837de",
+      "bytes": 11605,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/openai-chatgpt.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/openai-codex.ts",
+      "sha256": "2b73b65d0a65b770708a4aead7d89c11f3656c4c2a1b055acd98a4186bab0865",
+      "bytes": 13447,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/openai-codex.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/openrouter.ts",
+      "sha256": "3d90d1955672b64e3039e760c41b4ff1c43f5b3fc6fcbe7f80fa6f552997893a",
+      "bytes": 5807,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/openrouter.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/pkce.ts",
+      "sha256": "33835111577490103dbb7509b7687db1643691d7b425845428f3cbeb873fe9cf",
+      "bytes": 997,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/pkce.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/radius.ts",
+      "sha256": "ee5d79f98e567883fbebb831c2e9acbe92a844d40d041eb275c9534428ef03b5",
+      "bytes": 9743,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/radius.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/trusted-url.ts",
+      "sha256": "05658c57e4b6666d1ca510b80874f2087d9128976e40040a0e8d4a8ed5c54cd7",
+      "bytes": 567,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/trusted-url.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/oauth/xai.ts",
+      "sha256": "d78bc70b7031326d51bf1348266fcd576e77590ceefdea9a4ed962e403444a78",
+      "bytes": 7624,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/oauth/xai.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/resolve.ts",
+      "sha256": "b64d4b13ccdb3e8d056ec4849190aa68f002988ee0417317151d59d8668502ec",
+      "bytes": 7491,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/resolve.ts"
+    },
+    {
+      "path": "packages/ai/src/auth/types.ts",
+      "sha256": "9649ee48d0617ceff91b9adc6c40496e706a5730ad22272805dd88f4ffe1b1e6",
+      "bytes": 9105,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/auth/types.ts"
+    },
+    {
+      "path": "packages/ai/src/bedrock-provider.ts",
+      "sha256": "427a4e76812ea4ac42133e7f41e75df99e0edaff883659c96a0e4ec78f670f9f",
+      "bytes": 140,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/bedrock-provider.ts"
+    },
+    {
+      "path": "packages/ai/src/bun-oauth.ts",
+      "sha256": "75ec104d9f9cfc8123f14e81d57f9a988c9b31537cd35063ad81b77271ebd822",
+      "bytes": 1098,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/bun-oauth.ts"
+    },
+    {
+      "path": "packages/ai/src/cache-warming.ts",
+      "sha256": "f75fe444095fdf2acd8b20717c2ca0d74852dffddfcf94e7cf1db0e17544d72e",
+      "bytes": 5517,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/cache-warming.ts"
+    },
+    {
+      "path": "packages/ai/src/cli.ts",
+      "sha256": "a9727d6261801464dee7a58a5d9c03720290009b56a0c143105e5310c331ef4e",
+      "bytes": 4752,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/cli.ts"
+    },
+    {
+      "path": "packages/ai/src/compat.ts",
+      "sha256": "fe077a90f918a69fa6595cf9a7b4571e28e78b57fd52ccde498c5151838569be",
+      "bytes": 10806,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/compat.ts"
+    },
+    {
+      "path": "packages/ai/src/compat/extension-oauth-types.ts",
+      "sha256": "ff8e409418946ee796939b41c6c977bcd795e080b0295ba11e93476dd2e52bab",
+      "bytes": 1398,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/compat/extension-oauth-types.ts"
+    },
+    {
+      "path": "packages/ai/src/env-api-keys.ts",
+      "sha256": "419a05b55975c91c78b2731f66d1facaf40775f137116d189717f6b7df747293",
+      "bytes": 8342,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/env-api-keys.ts"
+    },
+    {
+      "path": "packages/ai/src/image-models.ts",
+      "sha256": "64fcb173b4f2860091e45e4c4449b2ae5b34841248b5e00116f183cb9030fd57",
+      "bytes": 2428,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/image-models.ts"
+    },
+    {
+      "path": "packages/ai/src/images-api-registry.ts",
+      "sha256": "721eea58a7286bea742611b4513c0c076c739db64835ef5183c23da7abf1f80b",
+      "bytes": 1578,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/images-api-registry.ts"
+    },
+    {
+      "path": "packages/ai/src/images.ts",
+      "sha256": "5f8f99d4676492cb42de5b05cb39a482cf4918914265ad25ba4d3393d1d084c1",
+      "bytes": 920,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/images.ts"
+    },
+    {
+      "path": "packages/ai/src/index.ts",
+      "sha256": "43ba4f250fd67350327203eed501b7affbe6c55b719837b98c9353fa0d2d501e",
+      "bytes": 2426,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/index.ts"
+    },
+    {
+      "path": "packages/ai/src/lazy-bedrock-provider.ts",
+      "sha256": "8c9afb8c45b205a03444627f24eeb5c909b5e8a3ef7a64a522e00790ae9098b3",
+      "bytes": 680,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/lazy-bedrock-provider.ts"
+    },
+    {
+      "path": "packages/ai/src/lazy-oauth.ts",
+      "sha256": "105350b537ba509c24c37d6d8dcd15e3af0ec4405552d0f26f3531e0de105baa",
+      "bytes": 1408,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/lazy-oauth.ts"
+    },
+    {
+      "path": "packages/ai/src/legacy-api-aliases.ts",
+      "sha256": "784ae74c00b3cf2836b6ed930519b5d7d3aa1a7a4e7ace933af3bdad77df67e3",
+      "bytes": 6009,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/legacy-api-aliases.ts"
+    },
+    {
+      "path": "packages/ai/src/model-catalog.ts",
+      "sha256": "567b559600439eac5e6c341658bb45b149c5e8a22e34624a54ad5a06f5a92885",
+      "bytes": 2706,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/model-catalog.ts"
+    },
+    {
+      "path": "packages/ai/src/models-store.ts",
+      "sha256": "34ee433ca1501e98d19f31e0e5adf8d1721902e9f35e46c270626e32d7f711cc",
+      "bytes": 1698,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/models-store.ts"
+    },
+    {
+      "path": "packages/ai/src/models.generated.ts",
+      "sha256": "3f775249b6724b8b5c10d493c2b15ddad7fe1f6ace5198b1329aa19b6b048e1c",
+      "bytes": 18822,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/models.generated.ts"
+    },
+    {
+      "path": "packages/ai/src/models.ts",
+      "sha256": "b7e5445c517af3e96f2c7aab733ebdd2beef165a4a78e77aff7100862645ae15",
+      "bytes": 48983,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/models.ts"
+    },
+    {
+      "path": "packages/ai/src/oauth.ts",
+      "sha256": "1250a2a276dc310849e64a0fd306a896d42e47ad0fc8d9394279eaee4e11cdff",
+      "bytes": 281,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/oauth.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/all.ts",
+      "sha256": "1b184fc2a5099b2005154be51a3a81074dba739b8d83b58849835aff22c43952",
+      "bytes": 8416,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/all.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/amazon-bedrock.models.ts",
+      "sha256": "a58f19a9d6009f7886bee42cc7107c91a8ad2c1b2c3c73a920e1b8888c9ff78b",
+      "bytes": 842,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/amazon-bedrock.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/amazon-bedrock.ts",
+      "sha256": "e32611e8d2d4e71ee5d0ba426da60c0aecf42d1bc34ccc3d0d49ce877c621a8c",
+      "bytes": 3333,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/amazon-bedrock.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/ant-ling.models.ts",
+      "sha256": "ec1d85d1273268e8a386d1c1509412cad090bffc8ef3bb4574bf6f080391d162",
+      "bytes": 782,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/ant-ling.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/ant-ling.ts",
+      "sha256": "20ba100f8a9150f809fc42bf60f1d23840cc358d636793f1ec9fddf0e9feb2a7",
+      "bytes": 575,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/ant-ling.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/anthropic.models.ts",
+      "sha256": "59781437b9f0503e0e6391d2205f438d95b8bb7a68445066ec7fe3d34fcb8423",
+      "bytes": 792,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/anthropic.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/anthropic.ts",
+      "sha256": "433ed7ad9d512fbfb80553c047ff18f02654e3e43dd6b9723953220077e6220a",
+      "bytes": 3051,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/anthropic.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/azure.models.ts",
+      "sha256": "1da3916d1ffecbc9e6d34425620ced0b326dbea7a224a856e2f8f179749e831d",
+      "bytes": 752,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/azure.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/azure.ts",
+      "sha256": "6eca38c6ef2adcf814d3fab93c580a520240d90eac750609761b3e581d2f8545",
+      "bytes": 2300,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/azure.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/baseten.models.ts",
+      "sha256": "3d322e618fa3999635218a4d38d3bb188470112b8413117a101962fbe15139bb",
+      "bytes": 772,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/baseten.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/baseten.ts",
+      "sha256": "c3833be0c64c4d5c96810403e23e966bb779bf2c045619b6fbac18ff27ac92f5",
+      "bytes": 572,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/baseten.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/cerebras.models.ts",
+      "sha256": "bc250b89246dbc0fa9448e40618c6b52841457f208b5e32cd188821318c3a57b",
+      "bytes": 782,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/cerebras.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/cerebras.ts",
+      "sha256": "457fc35499abea92be4ad7add4f08502d069293380be61bf05b11ae5352bce4f",
+      "bytes": 575,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/cerebras.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/cloudflare-ai-gateway.models.ts",
+      "sha256": "e0117365a24d7acfd1a8ddb1ba14966de57a59842a0d8faede434090051e14c0",
+      "bytes": 912,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/cloudflare-ai-gateway.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/cloudflare-ai-gateway.ts",
+      "sha256": "6f19bdcb965750aa1367f1c09eb883da16526644ad3a3cbcb60da8b53ca418ff",
+      "bytes": 1404,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/cloudflare-ai-gateway.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/cloudflare-auth.ts",
+      "sha256": "d0532efb4f00126286d71dbce6fcb95e581cd9477467dc4bd20f1df1a466f03e",
+      "bytes": 3505,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/cloudflare-auth.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/cloudflare-stream.ts",
+      "sha256": "6870da9b78b83699e3d8787ad4ce1ff7d78005a237e052f15b839887157a81a9",
+      "bytes": 1465,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/cloudflare-stream.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/cloudflare-workers-ai.models.ts",
+      "sha256": "44f468c376dfe8c5c6eb991ba1f97295e8b8165c654bdecafb63b9842c4443e1",
+      "bytes": 912,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/cloudflare-workers-ai.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/cloudflare-workers-ai.ts",
+      "sha256": "ad4d97721b01048d10b3e7ea6d2d0755dcd087f6623c1497c6f06c70c8511711",
+      "bytes": 1051,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/cloudflare-workers-ai.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/compat-schema.ts",
+      "sha256": "b9d604e1cf8ca44304b132db0603d64c9340b2d806a8814f8fb195f010136cfa",
+      "bytes": 30383,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/compat-schema.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/data-json.d.ts",
+      "sha256": "d30c397c753fb4c6a608ab2e2d95e50c763a369b591bcc2bd6e02147016f8aff",
+      "bytes": 74,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/data-json.d.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/deepseek.models.ts",
+      "sha256": "de057150f83f3c3f61dd20e3aa233732a9bd0c64b3d681138d9edd73a3aad32c",
+      "bytes": 782,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/deepseek.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/deepseek.ts",
+      "sha256": "4d4ac9870d3dcdb13a90627a95598314459f5cc2f8a122f802fab3b0d2840fee",
+      "bytes": 573,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/deepseek.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/faux.ts",
+      "sha256": "80ed6d9e760d1cc1bce6a894ffe1a35bd814a60762e3a8c6f3d4b09730afaf88",
+      "bytes": 22735,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/faux.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/fireworks.models.ts",
+      "sha256": "96c61a9aff3469c1e2ebe18d2828c9f19115b77228ed29550b78914f26ce56a4",
+      "bytes": 792,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/fireworks.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/fireworks.ts",
+      "sha256": "72dbb53e3bb8b0bc6c42dd7937ec11dd0126efe3176f11153b1d599a0c7776af",
+      "bytes": 769,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/fireworks.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/github-copilot.models.ts",
+      "sha256": "48047c7cf901c865ebbe58415dd91587a2f6c4fa3a5f3dfb5837a52b114984ec",
+      "bytes": 842,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/github-copilot.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/github-copilot.ts",
+      "sha256": "483112d03aeaba3d14c6c1f7afcd805595f401b7d95d833489efae312ff7419f",
+      "bytes": 2346,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/github-copilot.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/google-vertex.models.ts",
+      "sha256": "1b589830131433f429b4a138d5190552e487456fb62d7913ceea36b119680e37",
+      "bytes": 832,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/google-vertex.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/google-vertex.ts",
+      "sha256": "5e321e6d5b80824752ca96e7c9aba8a3fccce722a1793a40d5341a0406ef4878",
+      "bytes": 3734,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/google-vertex.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/google.models.ts",
+      "sha256": "997781baa090bc93ae6f4e175722c718fe41791ea2d9288699d55ba948efac54",
+      "bytes": 762,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/google.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/google.ts",
+      "sha256": "2d807d5f9273ede8c23970fe0414883ab362c677df80e4603d30b621232a2036",
+      "bytes": 587,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/google.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/groq.models.ts",
+      "sha256": "3268b29ecb0f69eafc15c0e6e82aaa5ca47839ce2f9dd6d065b0c6cadeae214d",
+      "bytes": 742,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/groq.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/groq.ts",
+      "sha256": "a8bbced4fbc37370892fec68fb7f03cf634d08d134d9f003fa63edb5a8b60873",
+      "bytes": 547,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/groq.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/huggingface.models.ts",
+      "sha256": "206313f67ceef9d36732d253b2c5291cc6d4e99b9dc2b35f6ff1d1a106d0cec0",
+      "bytes": 812,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/huggingface.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/huggingface.ts",
+      "sha256": "51c4af194c9989ab033c5b3303831ec9e2df999f51d9fa40ab6d28f632e8ff43",
+      "bytes": 594,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/huggingface.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/images/register-builtins.ts",
+      "sha256": "4149e3a2acaf11e8bf1890859ed1c4af13ff7eb1a2cb9bb55f1b5be5770732b6",
+      "bytes": 1696,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/images/register-builtins.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/kimi-coding.models.ts",
+      "sha256": "132fafd9af9f0f5299d64e407e37a249f0b336ea4175d4ae32387fd092eb5789",
+      "bytes": 812,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/kimi-coding.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/kimi-coding.ts",
+      "sha256": "7b74ceaa07c4b90fbafccaeff5085bc6493bce28a04097540a3589f23cbc14bd",
+      "bytes": 836,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/kimi-coding.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/meta.models.ts",
+      "sha256": "735563ae55c7e8c26bac58e10d33be1d6752d4ea1c30d5ceb948b4c0daf8577f",
+      "bytes": 742,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/meta.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/meta.ts",
+      "sha256": "71fdf9ee2c1cdeda61913088e019cc8e8618977611b3c5ccbf6219d4817e771c",
+      "bytes": 764,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/meta.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/minimax-cn.models.ts",
+      "sha256": "5ae1f5579325077010249da16354210c4f673ab8607b1fdb22008c4ccf2de72c",
+      "bytes": 802,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/minimax-cn.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/minimax-cn.ts",
+      "sha256": "ae3170234556ef355f7cffcfc666888992ae50caa8daf07352f22bac69cca0ba",
+      "bytes": 598,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/minimax-cn.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/minimax.models.ts",
+      "sha256": "bea52f58d1f72427598d913ffe4e966d36f56fb8d25454daedf58b7f1826898c",
+      "bytes": 772,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/minimax.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/minimax.ts",
+      "sha256": "d571a6a8b5a47daf40b034a2dae4ac902a252fbd44b073c4caee8eeb1d7035b5",
+      "bytes": 573,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/minimax.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/mistral.models.ts",
+      "sha256": "3ddd78356f6ae36e9bc8674561d51b6632ae5c79c7e3d708ab3b8e3aa465a6ed",
+      "bytes": 772,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/mistral.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/mistral.ts",
+      "sha256": "dfcd087d7317d6a6cd1acf701547567435f5eaf0c1cc1d8eb89eed7e977c2fb3",
+      "bytes": 575,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/mistral.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/model-schema.ts",
+      "sha256": "446f06d10c8a60be5749bfad79fb36c70401c2d746448fa915ade9be82b827b0",
+      "bytes": 4652,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/model-schema.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/moonshotai-cn.models.ts",
+      "sha256": "45994404155d3cc61e0c4cbcfdfc5fd287dfdfe24534c6175efbf8f38b0d0286",
+      "bytes": 832,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/moonshotai-cn.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/moonshotai-cn.ts",
+      "sha256": "da8ec0ed30a2cf42972cead61a93b1fcb64380095f9d062ee4ed9e4807ebd5bc",
+      "bytes": 608,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/moonshotai-cn.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/moonshotai.models.ts",
+      "sha256": "daee635ced591db974b90de0545ec6cecad28dde0e250daec018634ae0b49387",
+      "bytes": 802,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/moonshotai.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/moonshotai.ts",
+      "sha256": "2e269cca0231ebdbd2a58848ab3d19b0a43697e132b48a679e3c1b0cd4897665",
+      "bytes": 591,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/moonshotai.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/nvidia.models.ts",
+      "sha256": "959d50ffe6155a3bba3236e8a6c44e73bb741d6926a0c4c303f5f6b6f4cbd581",
+      "bytes": 762,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/nvidia.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/nvidia.ts",
+      "sha256": "73c981d27b364f83a32983d19f4ded346acf6af7eb4a653334622f891aedf860",
+      "bytes": 568,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/nvidia.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/openai-codex.models.ts",
+      "sha256": "c40f76d4480028aaa648245b2606fe2e31ec2ab840b35e0e9340b6671de2dd08",
+      "bytes": 822,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/openai-codex.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/openai-codex.ts",
+      "sha256": "c63a59ad55921466182f2033240178fca715faf09dd7fd9878533829ca90a70f",
+      "bytes": 739,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/openai-codex.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/openai.models.ts",
+      "sha256": "94691882b0fd3cd4314b51692c9f1c343cdbdc85bb4469ff80bc6af41db9ee89",
+      "bytes": 762,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/openai.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/openai.ts",
+      "sha256": "899573159312b94f4ae53a3af25d3b92c86b583f7635dd3c14d95395b46f4644",
+      "bytes": 1390,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/openai.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/opencode-go.models.ts",
+      "sha256": "c58db30604c66d2e22c9c4f0f4d67ba668b9edc434424ddc3a56ff2ba07e10dd",
+      "bytes": 812,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/opencode-go.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/opencode-go.ts",
+      "sha256": "aee7367398cf29698af3048a0a8b42cae4650c2325a9ffaae047ef60a4f6a8c5",
+      "bytes": 1246,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/opencode-go.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/opencode-headers.ts",
+      "sha256": "57a97177294665039f40a34cf421514ecd41527d5042f5185639557b6a7d80a1",
+      "bytes": 1080,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/opencode-headers.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/opencode.models.ts",
+      "sha256": "3adbe6a6643d2e8c93093c8b797499e7a71e2e83a6f3e78dbb81bb44b627dc7c",
+      "bytes": 782,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/opencode.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/opencode.ts",
+      "sha256": "49ae87fcc03c8a7a62191e336a3b45d5f87349816ced8f9fa5a890463fe4e0cf",
+      "bytes": 1541,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/opencode.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/openrouter-api.ts",
+      "sha256": "1aec6dae5c9e86acec42441e9927e49e68666a7983035ab6a2833979d1c3774f",
+      "bytes": 2717,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/openrouter-api.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/openrouter.models.ts",
+      "sha256": "326fca54874290d40d4051f137de02a32f663d37e2197c8f1224aa590b219419",
+      "bytes": 802,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/openrouter.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/openrouter.ts",
+      "sha256": "42e9f9f45305a9a5d955b81070aa6bede77ea04463059ed89bcfe6b07fd4cdf2",
+      "bytes": 4199,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/openrouter.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/qwen-token-plan-cn.models.ts",
+      "sha256": "a6f7a1bbcee0445c7e78cb172a8a54c2a471c8f50e2b5d867948dac20cd4e888",
+      "bytes": 882,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/qwen-token-plan-cn.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/qwen-token-plan-cn.ts",
+      "sha256": "541821f5f3f262912eb4fe5c0c55a8777583e3c21f5419d8db85c4013e77e1b2",
+      "bytes": 750,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/qwen-token-plan-cn.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/qwen-token-plan-individual-cn.models.ts",
+      "sha256": "983fd4875f83dfbb917c31659260d9c3bc705f6c54cac3fefeb0f1a27f6e8f12",
+      "bytes": 992,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/qwen-token-plan-individual-cn.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/qwen-token-plan-individual-cn.ts",
+      "sha256": "784c51bdd128b2fa6ed716070abc6515f32dbc96d7026efd61d4afb0a311d1b2",
+      "bytes": 822,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/qwen-token-plan-individual-cn.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/qwen-token-plan-individual.models.ts",
+      "sha256": "505af8799095bc96553be725083a5f6c79211a0bf481463580cc895847eb80fb",
+      "bytes": 962,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/qwen-token-plan-individual.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/qwen-token-plan-individual.ts",
+      "sha256": "736688c0ac2a46fa3489535c958aed175762010acd23f8d2cc0d2d0165a49573",
+      "bytes": 796,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/qwen-token-plan-individual.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/qwen-token-plan.models.ts",
+      "sha256": "b4e39c74da7e0bdd7c1612ba075effa29adf15567a057d2ee1ec5a4ba8bbf618",
+      "bytes": 852,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/qwen-token-plan.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/qwen-token-plan.ts",
+      "sha256": "e4cf5dd0c16ea1f47efecc97c86f76d84c532b675ccee9e6f7fa1350a038a06e",
+      "bytes": 724,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/qwen-token-plan.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/radius-config.ts",
+      "sha256": "0e8c55d29039d760ba4cb8a763e61ea742ac13b3acdf42891c82486a610ab4f4",
+      "bytes": 3392,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/radius-config.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/radius.models.ts",
+      "sha256": "3a4e841469e9b05e854aa57aef10a3064507308ec381c55d9a6cb82d9ab5ca5d",
+      "bytes": 762,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/radius.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/radius.ts",
+      "sha256": "40acce75f4f5c99cbeb03247cbf0fbdde9e911b097af3c25132cdf1f75346c32",
+      "bytes": 3146,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/radius.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/schema-builders.ts",
+      "sha256": "5309cc3d78663f0234cffea2cf5ca9765f2d69c6bace52991ea8c9e42b6e6e0a",
+      "bytes": 1415,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/schema-builders.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/together.models.ts",
+      "sha256": "60d732a7883ff9514781debec5d24bb2a1128cd40cf3fe1b60b771346e150a10",
+      "bytes": 782,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/together.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/together.ts",
+      "sha256": "cbf232b1bfe5753bba855f0a95e2c4d180db8155121effcbdffc955fe090738c",
+      "bytes": 575,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/together.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/typesafe.models.ts",
+      "sha256": "eec5832f5a9ab44a6a83e7e6675b15e6f9bf3042f9f126482df009f5ae3b522d",
+      "bytes": 782,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/typesafe.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/typesafe.ts",
+      "sha256": "24e2b1f19118486e0064e252c3860eba41fade01a2e50147bf7406d00c6f4ba8",
+      "bytes": 582,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/typesafe.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/vercel-ai-gateway.models.ts",
+      "sha256": "6dbe478b699f68c892b7bc6058b0a03d7d5839436d33aebfebd0b853119bc7ec",
+      "bytes": 872,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/vercel-ai-gateway.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/vercel-ai-gateway.ts",
+      "sha256": "f469f498e7de52915525d3ac645ae8c73bdb6dee7624e7ab68d139c7e91cc279",
+      "bytes": 981,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/vercel-ai-gateway.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/xai.models.ts",
+      "sha256": "a7e933c5971418b92f7746d2add3e7f9b4cceef7cdc41a52d4f106097b3324a8",
+      "bytes": 732,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/xai.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/xai.ts",
+      "sha256": "841c361fc5ebb2d91c3f6aa46ce008f354ea287cce36ed2105ae815b7e5e9831",
+      "bytes": 764,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/xai.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/xiaomi-token-plan-ams.models.ts",
+      "sha256": "9fdf68757713eb503015b4b8b7e4f3b526e0dc8a6a9bb0cfc12f3e9e3454f8f8",
+      "bytes": 912,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/xiaomi-token-plan-ams.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/xiaomi-token-plan-ams.ts",
+      "sha256": "59d03fc70eca720f8ca9a9f676aedaf241524dac26c179a78e2e30aabe116e0f",
+      "bytes": 690,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/xiaomi-token-plan-ams.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/xiaomi-token-plan-cn.models.ts",
+      "sha256": "b41761fb9db91a2d2e7adb62d08a8a15ed506276d751bd858a42be3eb7122d63",
+      "bytes": 902,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/xiaomi-token-plan-cn.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/xiaomi-token-plan-cn.ts",
+      "sha256": "255528bca12e929f0f683bcbf5a6b8ef0de779bb484b128bdda23bf2fb80caa8",
+      "bytes": 681,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/xiaomi-token-plan-cn.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/xiaomi-token-plan-sgp.models.ts",
+      "sha256": "e0bd7340b3b7cafd295d1067f1007b65dfdefe4d8a654d3ddec1b2bb24fbee8d",
+      "bytes": 912,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/xiaomi-token-plan-sgp.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/xiaomi-token-plan-sgp.ts",
+      "sha256": "536da73a1588741c6a70809b5e94ab5a1ba2b8e81f24116e3ed734d6bc60b5e8",
+      "bytes": 690,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/xiaomi-token-plan-sgp.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/xiaomi.models.ts",
+      "sha256": "9390da6a31dc48af4585a1cbe70c14c6dd2b2c6b39f34aff180d0485d1311126",
+      "bytes": 762,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/xiaomi.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/xiaomi.ts",
+      "sha256": "d0d20dbcbcecca8b02948df1506ffa474461565546f7c24dfce44aebebef2344",
+      "bytes": 562,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/xiaomi.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/zai-coding-cn.models.ts",
+      "sha256": "d98fccc024b3dd67adcad201dca2063dcb60febf2d0c5bbeda548bb5b436f737",
+      "bytes": 832,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/zai-coding-cn.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/zai-coding-cn.ts",
+      "sha256": "89ff82b1f7b1a7e3427498598ce03574d76217f1c38b0d1731be82b6d8ff87a7",
+      "bytes": 632,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/zai-coding-cn.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/zai.models.ts",
+      "sha256": "4f0cb4c1a2a6334864eebd3a022e8ec88990291010b1b19343f2242a09a8b5c7",
+      "bytes": 732,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/zai.models.ts"
+    },
+    {
+      "path": "packages/ai/src/providers/zai.ts",
+      "sha256": "489a48539c3abc291315dad6f8b7c5554f5f3f9bf8b2a11a60d4ab2cbd3c2f74",
+      "bytes": 546,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/providers/zai.ts"
+    },
+    {
+      "path": "packages/ai/src/session-resources.ts",
+      "sha256": "3e6d76f038d6b7fe515ede0b6650d41a7df16eb4b3a9f1aa91c9de329ff092e2",
+      "bytes": 671,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/session-resources.ts"
+    },
+    {
+      "path": "packages/ai/src/telemetry.ts",
+      "sha256": "91c635e9e3760869faa9d26af9f0347152b11006dac18f7e9733c7b4dae3b086",
+      "bytes": 7572,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/telemetry.ts"
+    },
+    {
+      "path": "packages/ai/src/types.ts",
+      "sha256": "8f6b4b9f443708c567dea650d40d247c547e5f3a36481d86acbee545cd038f22",
+      "bytes": 33498,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/types.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/abort-signals.ts",
+      "sha256": "320d17e2354c4e66afccf48337d79d1cdb78bc3c42a6f5be993702175711f4ab",
+      "bytes": 1116,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/abort-signals.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/abort.ts",
+      "sha256": "e81dc16de331e82d7f15759b27e38c7d0a3d28955693e0cf157dd52dadea7035",
+      "bytes": 1374,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/abort.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/diagnostics.ts",
+      "sha256": "06fcbc2347f65a43938078094a7118036b5f12e73147affb5c73cd72753443f0",
+      "bytes": 1399,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/diagnostics.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/error-body.ts",
+      "sha256": "aebab90c2e64630dc834ef5e65af4d56a5f9d24aeaff020891539497b160ba8a",
+      "bytes": 7686,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/error-body.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/estimate.ts",
+      "sha256": "b1fb184f293167b9f270567a09bf43e296ff7dd809e26fa4bc5c1f968946eaed",
+      "bytes": 4272,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/estimate.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/event-stream.ts",
+      "sha256": "9fd5e33a8e295d88b5911af71d7afbfd437c9620288808d18331f16811e24dac",
+      "bytes": 3971,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/event-stream.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/hash.ts",
+      "sha256": "2cdfce4af41810d1a92c7f0a55c78637a3173041038aafd85b378be345761ed8",
+      "bytes": 540,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/hash.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/headers.ts",
+      "sha256": "423ded49de35ee755f62229ccd64bed6448739c78c6111226ff8e4a201cf9732",
+      "bytes": 783,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/headers.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/identity.ts",
+      "sha256": "873fded86c5310497e6cc375256f3c85fffb2a9528145d96e6464142778ba1de",
+      "bytes": 8960,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/identity.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/json-parse.ts",
+      "sha256": "b101d288394a45498a50e06966c753ffb55a2b4900bec24ecbecafb7c17591bd",
+      "bytes": 3846,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/json-parse.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/model-operations.ts",
+      "sha256": "d8a7bb663ad3b97253f03b424c6d9e821ed066c8c0449aa00e1f06b75f41115b",
+      "bytes": 2485,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/model-operations.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/models-error.ts",
+      "sha256": "f35f82bd86123be7ef05e86036f18e8d3d5df14f394f558b22c38b23d122c12c",
+      "bytes": 794,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/models-error.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/node-http-proxy.ts",
+      "sha256": "a13ab6556d127e6fb097147b209c68e47aed8e724e2774e7dd7df21ff91d9d5b",
+      "bytes": 4175,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/node-http-proxy.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/oauth-page.ts",
+      "sha256": "a5c0f7ddd7a1a803c8fbaf65adaffb6a7710a70a75b5559a749ba811942fab40",
+      "bytes": 3125,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/oauth-page.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/openrouter-cost.ts",
+      "sha256": "be85df657d240b950f243471e09252660fb51fd0560e6318f7ed4846dbc23269",
+      "bytes": 2063,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/openrouter-cost.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/overflow.ts",
+      "sha256": "c0ff08ba392e99b628226e62db1ca74aef5c459c0d1dab1fc2c60d6c48e0299a",
+      "bytes": 10916,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/overflow.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/provider-env.ts",
+      "sha256": "3829251ae0674cef7ca09800cee9f46d4e305770129b72b822ea2f6f85efe675",
+      "bytes": 1718,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/provider-env.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/provider-retry.ts",
+      "sha256": "91350009509d50845ff0c609bf98bd8818081b6fcc64d034e6d45522f41db9ab",
+      "bytes": 4289,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/provider-retry.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/retry.ts",
+      "sha256": "eb95b3daec3bd7d14a1c3fba88a64611596ba4d9c79db62b8bfda5f7847df5ec",
+      "bytes": 11792,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/retry.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/sanitize-unicode.ts",
+      "sha256": "f8ef2c957f9f13a77df45ebf344f1b852dfe8f2e3d164d815127ea7290c12e22",
+      "bytes": 1167,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/sanitize-unicode.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/sleep.ts",
+      "sha256": "c6d01d46a40b0aa99d3308a5ecec37417f434bdc839ea8f8853f776e2fb1981c",
+      "bytes": 403,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/sleep.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/streaming-json.ts",
+      "sha256": "eb237f041513bae5780b7a6f526c91028bb9eb1bf78b7dd5a5f7dc1b8f712210",
+      "bytes": 21576,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/streaming-json.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/string-enum.ts",
+      "sha256": "b3ee806c53ce2144892ea214a3fad617be55ba9073b84f6ebaefaa5e0b98637b",
+      "bytes": 843,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/string-enum.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/text.ts",
+      "sha256": "afd14685bef440b184b32c2ddb8bc5c751c542e5114d4384b66befbc6af0cec3",
+      "bytes": 2104,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/text.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/transcript.ts",
+      "sha256": "1a99597907e03b3716de601e3beff5b97698f8b1d5ba67f71f37eeea57b92218",
+      "bytes": 11312,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/transcript.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/uuid.ts",
+      "sha256": "234a48d4b999e69188fdfa49173ccfa7887d947e443ef206cc30219515105a1f",
+      "bytes": 1880,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/uuid.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/validation.ts",
+      "sha256": "78675918c09c649aba19b6d268cc07aacb25629351ae2950d18d5b3d282867ad",
+      "bytes": 3002,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/validation.ts"
+    },
+    {
+      "path": "packages/ai/src/utils/version.ts",
+      "sha256": "ab4da932eb2578ed1026c610c7cd2e4b1af93daf7c3a11f211096cdb811caf45",
+      "bytes": 145,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/ai/src/utils/version.ts"
+    },
+    {
+      "path": "packages/coding-agent/README.md",
+      "sha256": "fbc7abec7d0829ac8bc4b217e950794e1ba4d8d1b3e0850f970da318ad72e863",
+      "bytes": 4080,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/README.md"
+    },
+    {
+      "path": "packages/coding-agent/docs/compaction.md",
+      "sha256": "b5b23d10bb86d8ab32b67f80a7e57febd953222c6da6fd422ae91d232ef28faf",
+      "bytes": 24093,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/docs/compaction.md"
+    },
+    {
+      "path": "packages/coding-agent/docs/settings.md",
+      "sha256": "a0579b5f63a92f96e60e2397d0c2eebfe0ca9957395c146eb682ab1d823bd43a",
+      "bytes": 14367,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/docs/settings.md"
+    },
+    {
+      "path": "packages/coding-agent/examples/extensions/custom-compaction.ts",
+      "sha256": "ea797b3508fd8600526f381466e8b08bb84f3d234932a9d6ce512698527d0aa9",
+      "bytes": 3971,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/examples/extensions/custom-compaction.ts"
+    },
+    {
+      "path": "packages/coding-agent/package.json",
+      "sha256": "4d1b946e675a6e0bed29170a3b947f0e4f1c45adfeec143674083de91762dc1c",
+      "bytes": 3969,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/package.json"
+    },
+    {
+      "path": "packages/coding-agent/src/core/agent-session-runtime.ts",
+      "sha256": "c00359bc246aca8ae265c4a29e89af098391a086ba2ef6b0425425b149f557e2",
+      "bytes": 15609,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/agent-session-runtime.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/agent-session-services.ts",
+      "sha256": "c69826f519aa21b2dc04768eb63b0d10e88be071195beaf43bb1292dec187d01",
+      "bytes": 7809,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/agent-session-services.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/agent-session.ts",
+      "sha256": "34751be67136d0f96443a9a1cd76aec972df5a1898f09f3ffc86c420e8ffef1c",
+      "bytes": 170518,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/agent-session.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/auth-guidance.ts",
+      "sha256": "8fbee7c272953bf881f22e9ce4b163bb0df9c091f63ee823dbfe32186991efe0",
+      "bytes": 869,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/auth-guidance.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/auth-storage.ts",
+      "sha256": "31d78283dc5c2a1ce456d9940c34fca1f4f8050c481f3da645aeb8309df6cd45",
+      "bytes": 16805,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/auth-storage.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/bash-executor.ts",
+      "sha256": "5a66b0464ec141f30f38f846ce003ed3e26ed2a728b58b455c8131cc99ecd9dd",
+      "bytes": 4486,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/bash-executor.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/bug-report-upload.ts",
+      "sha256": "3765668a4e70ff01d870ae381e74dd01819f27a0615fc58a9fd6540765afd7c9",
+      "bytes": 1365,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/bug-report-upload.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/bug-report.ts",
+      "sha256": "fe83a233e4f38e6d234b54cdf8e8177c6caf0bfb08846830fc7c6d319adc6b9a",
+      "bytes": 13258,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/bug-report.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/cache-stats.ts",
+      "sha256": "5998714de13c0548331ec3f953a3fa4d820464592fc4826671397289ed4e4eff",
+      "bytes": 6580,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/cache-stats.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/cache-warmer.ts",
+      "sha256": "1fd419dee1a2d7ec1904c33461702c5b605292524d971eb2960c6202f99b6936",
+      "bytes": 12812,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/cache-warmer.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/client-identity.ts",
+      "sha256": "8c17ba14d52fe1549c79b6ff8f7bcf3cc940d55d155d75dc4a4d7cea67e363c0",
+      "bytes": 644,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/client-identity.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/compaction/branch-summarization.ts",
+      "sha256": "274e63efb0722fed8ccf8656f6ee7ed7e75c9e9aa3ebd5c673e7d57b12bd72de",
+      "bytes": 13295,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/compaction/branch-summarization.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/compaction/compaction.ts",
+      "sha256": "32714966eb644da31cd84e8eb172965256160626b3d26ae9752c3894300f2b0b",
+      "bytes": 35401,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/compaction/compaction.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/compaction/index.ts",
+      "sha256": "f82bde781410ae1a638989ff91bde9cc7045341a76bb9757de2ea6beea4c077d",
+      "bytes": 156,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/compaction/index.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/compaction/utils.ts",
+      "sha256": "ba2b7e4b4fa02795ca2482b3f63d6ee7510c6a660240bb9bb0d5fa75f85a8a6e",
+      "bytes": 6003,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/compaction/utils.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/crash-log.ts",
+      "sha256": "9942412b5aff241215d04636f8e05c22940379cf6daedf766aeddf13d08d16ad",
+      "bytes": 5445,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/crash-log.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/defaults.ts",
+      "sha256": "e05e32e5613066667b52fa1d8864fec27b3564636f93af7983f53984bce02955",
+      "bytes": 267,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/defaults.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/diagnostics.ts",
+      "sha256": "1914431098db1b4638e4fb3582ac22e8125356c4ab024671494f565c6d5ffb39",
+      "bytes": 452,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/diagnostics.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/event-bus.ts",
+      "sha256": "fe5c39a57081fb9674c5bdc8c4bc6779bb8524c8895afc337af5ea517bdc71a2",
+      "bytes": 795,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/event-bus.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/exec.ts",
+      "sha256": "a527cf8c0878c5d3b6c7c85edec529159dbf3528a6ae29696367f5412c93180e",
+      "bytes": 5222,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/exec.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/experimental.ts",
+      "sha256": "b91285b8dbd14bfbb3fce3775dc4c994a057cf3efa07882fc1bd42c44fbfced5",
+      "bytes": 107,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/experimental.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/export-html/ansi-to-html.ts",
+      "sha256": "c34257ae39eba5beb6db50dfac75a1af069128374bac19ff87737cc86beb588a",
+      "bytes": 8086,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/export-html/ansi-to-html.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/export-html/index.ts",
+      "sha256": "6741a3b59795d3b25fea9f7385f84b7213fa869060152416cde7aa6802c44f9d",
+      "bytes": 11141,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/export-html/index.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/export-html/template.css",
+      "sha256": "c9d26cc314336192021d604c0f1a4a63115172b24d03500571379f9172c06fc9",
+      "bytes": 23131,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/export-html/template.css"
+    },
+    {
+      "path": "packages/coding-agent/src/core/export-html/template.html",
+      "sha256": "47d208235b066c856dae69c60281a3b99d164b99be9b81153d880375c9327105",
+      "bytes": 2271,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/export-html/template.html"
+    },
+    {
+      "path": "packages/coding-agent/src/core/export-html/template.js",
+      "sha256": "f04404c88e557a24c84d3e938d9f6b0521e2127c68ba401cc328315e59719417",
+      "bytes": 86679,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/export-html/template.js"
+    },
+    {
+      "path": "packages/coding-agent/src/core/export-html/tool-renderer.ts",
+      "sha256": "516bf5d7ae684c20584ca4d0b371c79820e846898da5c18f3f8781160c935159",
+      "bytes": 5631,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/export-html/tool-renderer.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/export-html/vendor/highlight.min.js",
+      "sha256": "837a6fa5b0c736b52bbde2b2b6190f305da3fc9ed41681db5321507057b5c846",
+      "bytes": 121727,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/export-html/vendor/highlight.min.js"
+    },
+    {
+      "path": "packages/coding-agent/src/core/export-html/vendor/marked-cjk-friendly.min.js",
+      "sha256": "93d2c938754cb24eef5b9ffecc268a98ef6beeb75dad614b0e874176aeeba565",
+      "bytes": 4754,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/export-html/vendor/marked-cjk-friendly.min.js"
+    },
+    {
+      "path": "packages/coding-agent/src/core/export-html/vendor/marked.min.js",
+      "sha256": "438eedfcf932a414d0d0bfeea32dc365c063563b8ca713b4687fc8f8b501e5e4",
+      "bytes": 44640,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/export-html/vendor/marked.min.js"
+    },
+    {
+      "path": "packages/coding-agent/src/core/extensions/index.ts",
+      "sha256": "806794f6bc9190de2319667420950da4bcb0c26406c475c79daaec680981f005",
+      "bytes": 5050,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/extensions/index.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/extensions/jiti-loader.ts",
+      "sha256": "199594e72a9d8abe002c5e80420b94bb65ad0d7953f301249cf7a08652359042",
+      "bytes": 177,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/extensions/jiti-loader.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/extensions/jiti-static-loader.ts",
+      "sha256": "b8507bc36a9c9bcb2f4bafbc70b103269ffc3fb7c9052d5d76bf290c4d51bc7b",
+      "bytes": 203,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/extensions/jiti-static-loader.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/extensions/loader.ts",
+      "sha256": "dbaf48552f1f0463ea1c4143cd31781c7b023735d71e62130dd71672e2e59d5d",
+      "bytes": 28763,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/extensions/loader.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/extensions/pi-ai-extension-view.ts",
+      "sha256": "119d56316bd9b344fea619f5441367c2a916de58d0ffc8aa665b5c9d44244455",
+      "bytes": 1145,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/extensions/pi-ai-extension-view.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/extensions/runner.ts",
+      "sha256": "6e305286a99c0364f58dfc89008b5d858363b3f38eb8c93686c3de5bd6b42475",
+      "bytes": 52349,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/extensions/runner.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/extensions/types.ts",
+      "sha256": "174549078f95dddd70e656c4eb54f73e0f75782af6a971cf6dc2ee622fa0917c",
+      "bytes": 87407,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/extensions/types.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/extensions/virtual-modules.ts",
+      "sha256": "adac2605d8f3e010a96a5a37bfd066e48eed8ddef024b354c21697da8d6dbf0d",
+      "bytes": 2258,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/extensions/virtual-modules.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/extensions/wrapper.ts",
+      "sha256": "7783d9e41dcb99fd10ebdd4e3d7aa4cef84fcf387f42be95265a5b7f6dcee14b",
+      "bytes": 1208,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/extensions/wrapper.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/footer-data-provider.ts",
+      "sha256": "024ae5b3f50a15db9c149f644845ffb267df838b3a555a0756db95043e05a0e2",
+      "bytes": 11687,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/footer-data-provider.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/http-dispatcher.ts",
+      "sha256": "d64922c476d11b90555b8f23cab92ce1f4f83174cb750c125a96d8d4374744e2",
+      "bytes": 4020,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/http-dispatcher.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/index.ts",
+      "sha256": "f12f5159161d394ff3239153741648c839b41dc15d2c6ede866a512a32dc0b0c",
+      "bytes": 2819,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/index.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/key-id-schema.ts",
+      "sha256": "a9c95165ec58e3b7ce8ce495fbe32d421fa75f6f72b49f037a64d876f109847f",
+      "bytes": 923,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/key-id-schema.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/keybindings-schema.ts",
+      "sha256": "586c0dd6dec805f274b45a5f20280191cb510eb607cd8737f4d84f0eaa4ee93d",
+      "bytes": 612,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/keybindings-schema.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/keybindings.ts",
+      "sha256": "4f63f9ce75c44b8c57e13edd63ad61bc835c67947d5931168abde393fe11aed3",
+      "bytes": 11592,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/keybindings.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/mcp-servers.ts",
+      "sha256": "dffabfa51dae2fbc0c2081034ae9ee77e9192bade717234c5524592b32a8bbfb",
+      "bytes": 11904,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/mcp-servers.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/messages.ts",
+      "sha256": "5397e3c96c9504266e4ee8b6e88d5098b3280ee7dbb0c687b74708c62a06c8d4",
+      "bytes": 5206,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/messages.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/model-config.ts",
+      "sha256": "792fe48456eae6175f121a4ef8bc15ebabccfd7f09691850eff2764f79f3a122",
+      "bytes": 8665,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/model-config.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/model-registry.ts",
+      "sha256": "f4ced2d92df9097647aba7da3ae0bb273fa8089e966be15dba880db51d5dee0b",
+      "bytes": 7309,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/model-registry.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/model-resolver.ts",
+      "sha256": "106643ad12eb0390d7d24ff011811fc53840e0c3f9040ce12ce6ba02c3b2e511",
+      "bytes": 25108,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/model-resolver.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/model-runtime.ts",
+      "sha256": "e47685a8b91ad1fc07bf85a93522d88d89d4181d97f2df6fcef11d1e581de1b1",
+      "bytes": 40432,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/model-runtime.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/models-store.ts",
+      "sha256": "9a93afb3ad9123e59cb61606e77d431b38bbeb3063afc0e2974341109f23db02",
+      "bytes": 5231,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/models-store.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/nested-tool-calls.ts",
+      "sha256": "15b0d9d5b24df2add64e7347b4f904c1948f97a0dd6512eb4f7de7884a9286b7",
+      "bytes": 8897,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/nested-tool-calls.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/output-guard.ts",
+      "sha256": "68c0e9a7533f0cf7270bb50a7558185a9f9a0f71304c85bb438dd620161a4f04",
+      "bytes": 3079,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/output-guard.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/package-manager.ts",
+      "sha256": "0062dc007759b0d3edde239963f55ae70ef533f7430ccbbafacfb4cfb0b53c84",
+      "bytes": 95903,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/package-manager.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/pi-ai-schemas.ts",
+      "sha256": "ba5a59729646209cbfa870d8a9b3def24d51c2eb21b1ea6a6a331690c35cddd8",
+      "bytes": 1947,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/pi-ai-schemas.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/pi-manifest.ts",
+      "sha256": "d5506c48ced4bb2572f55ce2f7d3f4bca8d3e30eece6ceb84d63f73cd0f00cf2",
+      "bytes": 1122,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/pi-manifest.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/preferred-providers.ts",
+      "sha256": "e8333eba0f1a50fe8045f9c2e5c00c6aa7c242f81eb4d765e72d2a7907b77da8",
+      "bytes": 1114,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/preferred-providers.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/project-trust.ts",
+      "sha256": "f269a26a2dc5b4891cae4dcf9ab2bba553dd1f3cb8e9594fc1b771ee19e37bff",
+      "bytes": 3057,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/project-trust.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/prompt-templates.ts",
+      "sha256": "1987cd656104a7a841183f60731d576e74b1ab195f46d83f8011350f696971d8",
+      "bytes": 10465,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/prompt-templates.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/provider-composer.ts",
+      "sha256": "89288d91995a97987eaa126a11f04216c400e6a8386bdef6061fd1fac95f8473",
+      "bytes": 28339,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/provider-composer.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/provider-matching.ts",
+      "sha256": "0641e907cad09cd680d287fdca3b4b4a3b9b4d399a7ac3c0ef584685be2486e2",
+      "bytes": 467,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/provider-matching.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/radius-mcp.ts",
+      "sha256": "fa4cf5e70befc49968a88c041d93fe8733dc181d97fd261a142a4e71ddaf5dd5",
+      "bytes": 1783,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/radius-mcp.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/radius.ts",
+      "sha256": "cdf5af03d5a5fb3464c83750f31ac15088cc3ad2240f2b53fbd0937e88ed02fc",
+      "bytes": 600,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/radius.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/remote-catalog-provider.ts",
+      "sha256": "71b0728b6018cd5024967a1a18896696091997b89210960d1311bbbf00db9b28",
+      "bytes": 9587,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/remote-catalog-provider.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/resolve-config-value.ts",
+      "sha256": "0f53dad47fe5d5d8837c022b7951ccd3bd5a9b577bd662f0986272110e83bcc7",
+      "bytes": 9339,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/resolve-config-value.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/resource-loader.ts",
+      "sha256": "933346d5752b71c52859c22c61adfe9dd50e8813e19db021d0bf8fca02f8463a",
+      "bytes": 49591,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/resource-loader.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/runtime-credentials.ts",
+      "sha256": "07bfebfa140759e5b7e4d82d585916f214499f245fde7407cbd3baecb00ce347",
+      "bytes": 2528,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/runtime-credentials.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/sdk.ts",
+      "sha256": "f0f6f2b14a61c5c3ebb31d40c97b3f73296a2f0334d582072383302d693714c8",
+      "bytes": 18373,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/sdk.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/session-cwd.ts",
+      "sha256": "471ff782992933a1a232e0ef5e9257247d56a7631ef933d87f1bdf2fe0dadfb7",
+      "bytes": 2218,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/session-cwd.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/session-export.ts",
+      "sha256": "8ec53e13bd4bc9097e4f7640e2fd2e58ffbbdcadce6df5efdf5cb5622f98d285",
+      "bytes": 1677,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/session-export.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/session-manager.ts",
+      "sha256": "4c95253a50b3a7f3dd3d4320c5e535c9556e88140d81a426089c455c2ca2ed93",
+      "bytes": 65038,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/session-manager.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/settings-defaults.ts",
+      "sha256": "9d5e572c3fb310600b6fefcf80f741b0f3aeca15478f3fe96b36c060a68aeb20",
+      "bytes": 1516,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/settings-defaults.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/settings-diagnostics.ts",
+      "sha256": "8ef3554ff841468a2493d9bab2754aa7a305471ea5754e54efccc363fe0dd0e1",
+      "bytes": 986,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/settings-diagnostics.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/settings-manager.ts",
+      "sha256": "7b21f0900b96b8b11751c046cc009bdbd62b2a6f579a96e9727c737d0dd5e62d",
+      "bytes": 47254,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/settings-manager.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/settings-schema.ts",
+      "sha256": "965de683b2fb61cedaee158a8bcb40601fa0e71026725a19bc84873ad3b61159",
+      "bytes": 18622,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/settings-schema.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/skills.ts",
+      "sha256": "79e7d971a26730e3a692c434c32dc63bd8ce36aa4bedaaaf96e405f4a39bc411",
+      "bytes": 14603,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/skills.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/slash-commands.ts",
+      "sha256": "4f404cefc207904ee084216ca9e14ea1c6dcbb5fb859724a91511a5a44a722f4",
+      "bytes": 2368,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/slash-commands.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/source-info.ts",
+      "sha256": "ad2d4ca1e364c4e3a0c2e113a047d5dbee1a2897d2eeb0d666b5b3fc2e3d51b1",
+      "bytes": 2362,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/source-info.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/system-prompt.ts",
+      "sha256": "eef891d637974d09a6611d33e52d66d5f2a93d6e9512259ba45f593c42143617",
+      "bytes": 9964,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/system-prompt.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/telemetry.ts",
+      "sha256": "5ec837b287ea0303f704a5278c586e2a5d4003f3ad2ccad94997d2fa59164855",
+      "bytes": 515,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/telemetry.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/timings.ts",
+      "sha256": "55e4d7f31bdf3727baa4e89f361a6abee9ae4a76f64a30369ea157cb37bbc2b2",
+      "bytes": 1577,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/timings.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/bash.ts",
+      "sha256": "dc97c3fa2a23e13981920bea85e6b135fc627610682bfadcdae6888b4ef1778e",
+      "bytes": 17418,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/bash.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/edit-diff.ts",
+      "sha256": "0e12aa6ddbc5c18ae8d93499c695e812f76eac9b2d97cd9b91846d2a7837d6dc",
+      "bytes": 26228,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/edit-diff.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/edit.ts",
+      "sha256": "8c40365f7c50b60ba27084f028ae7734b5ddba18a91b8aa29d939ed6d2aad7f2",
+      "bytes": 8413,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/edit.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/file-mutation-queue.ts",
+      "sha256": "33cb06ac9bcdf32c8b84d9d12e33be44c503a7670f668e003a3262cd34294d11",
+      "bytes": 1697,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/file-mutation-queue.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/find.ts",
+      "sha256": "ecfb9e05efa6086cf58305c87c87c7cd1d0098f6c4b084dca1cf4bd6b491515f",
+      "bytes": 14488,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/find.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/grep.ts",
+      "sha256": "4fc29730b5721ec9658fc13d5ec93961cc996e815842f15d2fe2d289c13ed91d",
+      "bytes": 12783,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/grep.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/index.ts",
+      "sha256": "3c66ea1e03530fb85436ee639f35add8bf72718ac6e76b738a1f41be58a2b472",
+      "bytes": 6784,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/index.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/ls.ts",
+      "sha256": "b8a7d1c020293a9087d43eb292052ecc4101c3be039ca1165063f8a03a763b34",
+      "bytes": 5919,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/ls.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/output-accumulator.ts",
+      "sha256": "df84af455dd33469657f6c0476e000836267b86ecf79d3f83e8852ceb4d62a3b",
+      "bytes": 7803,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/output-accumulator.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/path-utils.ts",
+      "sha256": "ab6f420d2388a41366113c17a25e356867820b87b02a169d044cfcf83e1997d3",
+      "bytes": 3626,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/path-utils.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/powershell.ts",
+      "sha256": "4eb47ec993011120960d73985c4d51ae40a3df91e95d76792100c2f0fe2b434e",
+      "bytes": 3437,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/powershell.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/read.ts",
+      "sha256": "d590d463083fb909aa3d20134825b3455b6d92a447ed1e8fa20ccebc5695a778",
+      "bytes": 16508,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/read.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/render-utils.ts",
+      "sha256": "691de101cb635dd8e899fa1f07175f7d3f0baf779022c816edd1b86b90a44cb4",
+      "bytes": 7075,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/render-utils.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/renderers/bash.ts",
+      "sha256": "ada1e7766ea385344691d944196ff2ff1af45c6f8f17604143b31fff8de55d9f",
+      "bytes": 4420,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/renderers/bash.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/renderers/edit.ts",
+      "sha256": "9f3f6d87ed42ab9a587e751c1299a42af12e6c76848110e8fa7dcbf6852367a8",
+      "bytes": 8242,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/renderers/edit.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/renderers/find.ts",
+      "sha256": "a33591e8193eb2a5591596019676899587f783149434f857eaf331edb8fabe70",
+      "bytes": 3180,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/renderers/find.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/renderers/grep.ts",
+      "sha256": "8a990da5f4305b0976ad4c245188fbf1fd5e4a3bad69b86c2ffd85bdd1115927",
+      "bytes": 3416,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/renderers/grep.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/renderers/index.ts",
+      "sha256": "27b2cff3b607f7d95392d91d9fc95fd975af2cdc4861f5e9f5646b06d41f84ae",
+      "bytes": 2024,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/renderers/index.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/renderers/ls.ts",
+      "sha256": "69ef43c9bcc3082b4c7880b0ad2edf4c0605c84fac326a2254e55397b9c81084",
+      "bytes": 2923,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/renderers/ls.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/renderers/read.ts",
+      "sha256": "524b4dd080192736d92fc5181ab02b2c1e68a8b208d01cf80a2075aa26c58843",
+      "bytes": 7115,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/renderers/read.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/renderers/write.ts",
+      "sha256": "59723b9e77710ef6bef218728bbc585debf53d2320955e7697cbc3e4d1c3bd20",
+      "bytes": 7453,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/renderers/write.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/tool-definition-wrapper.ts",
+      "sha256": "dcc1e90f646f4feff9dea53b5b22fe05f898a379b5b494b23a338a74c5247519",
+      "bytes": 2941,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/tool-definition-wrapper.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/truncate.ts",
+      "sha256": "a373ab54eb718a97f5757fe27f4750502e78e216aced34f56d1291bda9c08488",
+      "bytes": 8750,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/truncate.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/tools/write.ts",
+      "sha256": "b93b6a83eaee6959ae713934bbcdba834a39b023694a3ca986c73b331f771a3d",
+      "bytes": 3520,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/tools/write.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/trust-manager.ts",
+      "sha256": "ce480f9a1689e2da996609e9708443c391f9ab0cab5bcc047aebc1613b17e2f9",
+      "bytes": 7448,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/trust-manager.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/usage-totals.ts",
+      "sha256": "9295795b1320f73c7778296a788a9216185439dec117d5e3c7d83ab17f86a361",
+      "bytes": 3296,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/usage-totals.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/core/virtual-models.ts",
+      "sha256": "dd836e0623b57bba55fa99b73738427e089a80599a45acc86d7b28219fa26519",
+      "bytes": 10217,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/core/virtual-models.ts"
+    },
+    {
+      "path": "packages/coding-agent/src/modes/interactive/components/compaction-summary-message.ts",
+      "sha256": "8be0de10993c1c491f245e4d3f55e9ea3290ac1d33a51c5cc8026889d9a991fe",
+      "bytes": 3012,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/src/modes/interactive/components/compaction-summary-message.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/agent-session-auto-compaction-queue.test.ts",
+      "sha256": "c3dd09c31206891c764498d55606b044cea83767f7cefcac5f98ed0fdd70b0b4",
+      "bytes": 14233,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/agent-session-auto-compaction-queue.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/agent-session-compaction.test.ts",
+      "sha256": "13520564c4a3b70d0f6bd125d1fab07ae7ca148fbecd12cecc5c0e8651a0a146",
+      "bytes": 6924,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/agent-session-compaction.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/compaction-extensions-example.test.ts",
+      "sha256": "73c0c9cac5cc35c4113d3ff5819aa8b5fcbfc8c53816699123294a6798f35481",
+      "bytes": 4760,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/compaction-extensions-example.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/compaction-extensions.test.ts",
+      "sha256": "318be143ecdfc18b85d98c67d17128fb612e98d06bf023a65f37869a98844158",
+      "bytes": 12964,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/compaction-extensions.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/compaction-nested-calls.test.ts",
+      "sha256": "6dd449d0766c4271e8fd80f59f72607b3c4de81a1eaefbe3b8bfbb76b319d685",
+      "bytes": 1040,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/compaction-nested-calls.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/compaction-serialization.test.ts",
+      "sha256": "c02bf3f404f568116e699bb048e18e16d4af63c5a5a0467e9732c97e144f459a",
+      "bytes": 2879,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/compaction-serialization.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/compaction-summary-reasoning.test.ts",
+      "sha256": "505e91c6b438e34c19c8fe7061cfcc631b5f96cf419c73c5ecdc151823b3733d",
+      "bytes": 10473,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/compaction-summary-reasoning.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/compaction.test.ts",
+      "sha256": "829f29b4dc268b77baa4904c6283206ff19993f65e4503bcc1ce995be26c4b3b",
+      "bytes": 24542,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/compaction.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/interactive-mode-compaction.test.ts",
+      "sha256": "21bdd795cb20e836985614f7225695a7dabec8d7154554dc3fbdf54040975fb0",
+      "bytes": 9672,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/interactive-mode-compaction.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/settings-manager-compaction.test.ts",
+      "sha256": "ae8aa7c6425592805b45a4f104908052d9a05f832655428beea78591903bb25c",
+      "bytes": 7757,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/settings-manager-compaction.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/suite/agent-session-compaction-model-overrides.test.ts",
+      "sha256": "dbd7a851d115e739e5d7fe28d03a21321cde30729d8f872112f050aaeb5f78db",
+      "bytes": 6126,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/suite/agent-session-compaction-model-overrides.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/suite/agent-session-compaction.test.ts",
+      "sha256": "f5465edc995a99211eb9a6c236b53461a1c5a601a3d85891c9cc17d156a90286",
+      "bytes": 37321,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/suite/agent-session-compaction.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/suite/regressions/5217-compaction-reason.test.ts",
+      "sha256": "376c9329976962af494917b8f066d504391a793653739593738b6303aa9278b5",
+      "bytes": 3308,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/suite/regressions/5217-compaction-reason.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/suite/regressions/6647-compaction-retries-transient-stream-drop.test.ts",
+      "sha256": "dd9172e0d2d2547a89c8c065e51431a6906d68ce0c6323c6baa732bf90aecb14",
+      "bytes": 8060,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/suite/regressions/6647-compaction-retries-transient-stream-drop.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/suite/regressions/6768-copilot-compaction-base-url.test.ts",
+      "sha256": "8a8c424bb9bea4328dd7dcb6e65cfd5da229ecaef8957122a4bb29fe891bbc5b",
+      "bytes": 3564,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/suite/regressions/6768-copilot-compaction-base-url.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/suite/regressions/7048-compaction-truncated-summary.test.ts",
+      "sha256": "3db8ba6972e64c5365c48f87250d496d2c71703e717737cd4bb9496bea876f94",
+      "bytes": 1665,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/suite/regressions/7048-compaction-truncated-summary.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/suite/regressions/7150-rpc-prompt-during-compaction.test.ts",
+      "sha256": "26cbbdec4f2a1275e44c800c62f92e8d7a811ca9a293612f0ad9402a0ecb44bd",
+      "bytes": 2922,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/suite/regressions/7150-rpc-prompt-during-compaction.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/suite/regressions/8328-zero-usage-auto-compaction.test.ts",
+      "sha256": "d674c7a6ec94e556c900217e3dfb2e72cba55cfac4598929cc1fd939517d30dc",
+      "bytes": 2792,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/suite/regressions/8328-zero-usage-auto-compaction.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/suite/regressions/8989-fork-compaction-label-boundary.test.ts",
+      "sha256": "5fed6fff1f8102587cd2676be2365685a10328679cc6af068c70f2d62ec94628",
+      "bytes": 1098,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/suite/regressions/8989-fork-compaction-label-boundary.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/suite/regressions/9178-tree-during-compaction.test.ts",
+      "sha256": "21dee83475afbc7421e4c44594b51cd4f3666b68953fc91266de4ab0e305c482",
+      "bytes": 3814,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/suite/regressions/9178-tree-during-compaction.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/suite/regressions/9340-9777-auto-compaction-cancellation.test.ts",
+      "sha256": "7e1894d5f9c014b61c1cbce24981910bb26c356f834ae42b461a8fa4008cbaf1",
+      "bytes": 5460,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/suite/regressions/9340-9777-auto-compaction-cancellation.test.ts"
+    },
+    {
+      "path": "packages/coding-agent/test/suite/regressions/pre-prompt-compaction-no-continue.test.ts",
+      "sha256": "1eb3a140e8be50683ab91d3ee85561f8d050d2ce802bcc1677f8903a2a28fd4b",
+      "bytes": 2457,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/coding-agent/test/suite/regressions/pre-prompt-compaction-no-continue.test.ts"
+    },
+    {
+      "path": "packages/durable/src/harness/compaction.ts",
+      "sha256": "db15967e941d4216ab6ae4617fbf782b9b561d9ccc06aaf33208645123f4e54d",
+      "bytes": 22633,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/durable/src/harness/compaction.ts"
+    },
+    {
+      "path": "packages/durable/test/examples/24-compaction.ts",
+      "sha256": "f40b7e09024f33a5ae0a0c025f7ab77d9283c2143d5a41d480b5eab68637551e",
+      "bytes": 5862,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/durable/test/examples/24-compaction.ts"
+    },
+    {
+      "path": "packages/durable/test/harness-compaction.test.ts",
+      "sha256": "7d73105fd8f7b02e666e85a35a3660b052ad421209784be95b6548d21e262aab",
+      "bytes": 117037,
+      "url": "https://raw.githubusercontent.com/earendil-works/pi/827383a15262905f82e418483825a49dbb1adbf5/packages/durable/test/harness-compaction.test.ts"
+    }
+  ]
+}

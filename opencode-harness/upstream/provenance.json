@@ -1,0 +1,203 @@
+{
+  "repository": "https://github.com/anomalyco/opencode",
+  "commit": "2b2c6054f5861a3fc02943323eaded5f2874c990",
+  "archive_url": "https://codeload.github.com/anomalyco/opencode/tar.gz/2b2c6054f5861a3fc02943323eaded5f2874c990",
+  "archive_sha256": "d72f04b431938b78dd9407cf5679036c3f7ac36eb65925ee1238a2bd2fdbef28",
+  "retrieved_at": "2026-11-14T04:57:56.946471+00:00",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "625f0f619133f89bbbb2abe37369613dfa1885eba1e50d02170deb62bb42cb6b",
+      "bytes": 1065,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/LICENSE"
+    },
+    {
+      "path": "package.json",
+      "sha256": "b97897738379de1b64a391cc95b7a66ab1e6bc2cb2c02e23335699f25c438378",
+      "bytes": 7260,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/package.json"
+    },
+    {
+      "path": "bun.lock",
+      "sha256": "a92dd058f13653eadf8947fc4e1272c308de6c88f8e2b209359a4c2c37fccd32",
+      "bytes": 596416,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/bun.lock"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "66f0df238c0ccaab0e0bd9e5fc22c777e734ec2af6cf0ecd49531f84796f9939",
+      "bytes": 150,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/tsconfig.json"
+    },
+    {
+      "path": "packages/core/package.json",
+      "sha256": "60a89c0c567e558b2cf378edf6805f4894d7c7ec1200d8f1fc26b258d38ad05a",
+      "bytes": 4704,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/package.json"
+    },
+    {
+      "path": "packages/core/src/session/compaction.ts",
+      "sha256": "b5d8d43a4c0b00a74ae6b0779d38908eee5156be8bb2ce402aa861b9af98df8e",
+      "bytes": 61389,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/session/compaction.ts"
+    },
+    {
+      "path": "packages/core/src/session/recent-text.ts",
+      "sha256": "2a5f07f75572641bef8d67feb5a263f0ad44e3c7f919f69f8852413a1b67dea6",
+      "bytes": 3512,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/session/recent-text.ts"
+    },
+    {
+      "path": "packages/core/src/session/model-request.ts",
+      "sha256": "2a7b1730cb7b222347bec4b3bfbd7143574f1960ccec68ca3dff736ab36321ab",
+      "bytes": 21947,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/session/model-request.ts"
+    },
+    {
+      "path": "packages/core/src/session/message.ts",
+      "sha256": "67cffbc5963ea2fc7c8f77b64cea661597a4258ecdf6a6185ef4910cb888e8b9",
+      "bytes": 116,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/session/message.ts"
+    },
+    {
+      "path": "packages/core/src/session/history.ts",
+      "sha256": "5f73903a60680c2dd1e14267b935f7ae5e02c3dd1b93e04ecea0bcc4907c7216",
+      "bytes": 16586,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/session/history.ts"
+    },
+    {
+      "path": "packages/core/src/session/context.ts",
+      "sha256": "4b02e439fe766018c78c292b1530d45ee641c413333b758a5c6e51641567f0b8",
+      "bytes": 9870,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/session/context.ts"
+    },
+    {
+      "path": "packages/core/src/session/runner/to-llm-message.ts",
+      "sha256": "5289561c1304387d811ef42d8e75f6f79e8152d1950cb19da434d2a46473d490",
+      "bytes": 13014,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/session/runner/to-llm-message.ts"
+    },
+    {
+      "path": "packages/core/src/session/runner/retry.ts",
+      "sha256": "7d810092f26a00672b41b6279227a81ab58785dec0d5d031b4de5d68532f8df6",
+      "bytes": 2798,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/session/runner/retry.ts"
+    },
+    {
+      "path": "packages/core/src/session/runner/model.ts",
+      "sha256": "d60af414540a66e52e0f918a2bed2809fe77d59f7b3b1b7ca7ae5afb48e790c8",
+      "bytes": 5559,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/session/runner/model.ts"
+    },
+    {
+      "path": "packages/core/src/session/usage.ts",
+      "sha256": "ba6876de6ff985d7bb7f18bc3e2516079ae29d616540871866ee7f2705b42ad7",
+      "bytes": 2427,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/session/usage.ts"
+    },
+    {
+      "path": "packages/core/src/session/to-session-error.ts",
+      "sha256": "d40892d1ee6b46676c08c385126045776ee38b9910d0f502d692ce8101533328",
+      "bytes": 8329,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/session/to-session-error.ts"
+    },
+    {
+      "path": "packages/core/src/session/event.ts",
+      "sha256": "899d5d14af9236a9968d72d7459fda953d61af996da401e6a2e08a7756995008",
+      "bytes": 110,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/session/event.ts"
+    },
+    {
+      "path": "packages/core/src/util/token.ts",
+      "sha256": "a0b394f41ee02130da05e82d468aa705b684bff33287ebf1191a3e695bfef12c",
+      "bytes": 163,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/util/token.ts"
+    },
+    {
+      "path": "packages/core/src/state.ts",
+      "sha256": "4bf6907bc7ee9869e2d8c8aa5a5a29a62fd1e0bc9be1f2c75743069425f1161d",
+      "bytes": 9573,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/state.ts"
+    },
+    {
+      "path": "packages/core/src/instructions/index.ts",
+      "sha256": "5a378775cd447fbafd2f6746c8ab048877c7d099ac53ffb7b8400b078d457cba",
+      "bytes": 10285,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/instructions/index.ts"
+    },
+    {
+      "path": "packages/core/src/agent.ts",
+      "sha256": "cae29f26087f32183b9a7bc62b7738daf8f48df36703ec60064c3bd7a0968024",
+      "bytes": 3886,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/agent.ts"
+    },
+    {
+      "path": "packages/core/src/model.ts",
+      "sha256": "1e10dc15c7ee932d37287dedc7af7e3b91caa00187c94c79c9f1f232753af72b",
+      "bytes": 15408,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/model.ts"
+    },
+    {
+      "path": "packages/core/src/bus.ts",
+      "sha256": "8c68afdcfb7f75456cc6d6d7c4869b0bdd366a065b8fd98a363bd749faacecef",
+      "bytes": 40613,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/bus.ts"
+    },
+    {
+      "path": "packages/core/src/database/database.ts",
+      "sha256": "2f4fdbededbe67b5c1cc847a08434ac7076e299c1c374cb09cb0f86bda9ee501",
+      "bytes": 5180,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/database/database.ts"
+    },
+    {
+      "path": "packages/core/src/effect/app-node-platform.ts",
+      "sha256": "9538dacf8cb91788d99c9c2295e22371ad8c40b16e53758bd8dcae993021df6c",
+      "bytes": 1332,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/effect/app-node-platform.ts"
+    },
+    {
+      "path": "packages/ai/package.json",
+      "sha256": "b7784f50e5bd3b26d35e359ef98db398b17d8a10b6b7dc8e92f4109dfe6fec9d",
+      "bytes": 11551,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/ai/package.json"
+    },
+    {
+      "path": "packages/util/package.json",
+      "sha256": "361e5c63b75b53b15edd1122c89d122589cf3222e1eb6f5e29213a6e3d1efed6",
+      "bytes": 2293,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/util/package.json"
+    },
+    {
+      "path": "packages/schema/package.json",
+      "sha256": "3b20cbfbde056626997f0e859af4397491d1dcae509714565c0e03de3fc4dc7d",
+      "bytes": 904,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/schema/package.json"
+    },
+    {
+      "path": "packages/plugin/package.json",
+      "sha256": "bd4d9671887461de8387af88939f64314d85120548b9ca7f070425929c534639",
+      "bytes": 2665,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/plugin/package.json"
+    },
+    {
+      "path": "packages/core/src/config/plugin/compaction.ts",
+      "sha256": "700ab93d629f419e81e49eb7ac0e69d29f4396a9a8e8bd5307cab5d5da9db40f",
+      "bytes": 1332,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/core/src/config/plugin/compaction.ts"
+    },
+    {
+      "path": "packages/schema/src/config/compaction.ts",
+      "sha256": "5a45639229a849632ced52f3f7760522ec6d6ef132ee4c04b49a15441fad7e80",
+      "bytes": 994,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/packages/schema/src/config/compaction.ts"
+    },
+    {
+      "path": "services/site/src/docs/content/compaction.mdx",
+      "sha256": "3c3d22ab3fe105ddde7e9ce713e1e8af68d759890b9211f2a0d542af477b0f16",
+      "bytes": 8893,
+      "url": "https://raw.githubusercontent.com/anomalyco/opencode/2b2c6054f5861a3fc02943323eaded5f2874c990/services/site/src/docs/content/compaction.mdx"
+    }
+  ],
+  "scope": "Unmodified upstream source snapshot for the summary compactor and its immediate service context; not a deployable full OpenCode application."
+}

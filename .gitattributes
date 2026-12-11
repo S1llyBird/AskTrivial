@@ -1,0 +1,2 @@
+# Preserve the original whitespace of the frozen, source-derived Pi core.
+pi-harness/upstream-core.mjs -whitespace

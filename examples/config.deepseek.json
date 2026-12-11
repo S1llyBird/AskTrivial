@@ -1,0 +1,14 @@
+{
+  "baseUrl": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "apiKeyEnv": "DEEPSEEK_API_KEY",
+  "requestFormat": "default",
+  "thinking": {
+    "type": "enabled",
+    "reasoning_effort": "high"
+  },
+  "summaryMaxTokens": 8192,
+  "answerMaxTokens": 1024,
+  "contextWindow": 1000000,
+  "temperature": 0
+}

@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+node_modules/
+outputs/
+datasets/*
+!datasets/README.md
+*.log
+.DS_Store
+__pycache__/

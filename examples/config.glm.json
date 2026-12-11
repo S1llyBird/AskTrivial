@@ -1,0 +1,14 @@
+{
+  "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+  "model": "glm-5.3-flash",
+  "apiKeyEnv": "GLM_API_KEY",
+  "requestFormat": "default",
+  "thinking": {
+    "type": "enabled",
+    "reasoning_effort": "high"
+  },
+  "summaryMaxTokens": 8192,
+  "answerMaxTokens": 1024,
+  "contextWindow": 1000000,
+  "temperature": 0
+}
